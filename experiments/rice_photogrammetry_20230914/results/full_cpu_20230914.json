@@ -1,0 +1,77 @@
+{
+  "dataset_date": "2023-09-14",
+  "primary_images": {
+    "first": "DJI_0377.JPG",
+    "last": "DJI_0481.JPG",
+    "count": 105,
+    "excluded_images": ["DJI_0482.JPG", "DJI_0483.JPG"]
+  },
+  "camera_center_spacing_gps_m": {
+    "interval_count": 104,
+    "mean": 1.3843,
+    "median": 1.3661,
+    "q10": 1.2282,
+    "q90": 1.4668,
+    "intervals_1_to_1_8m": 95,
+    "large_gaps_m": [4.2161, 3.9415, 4.1711]
+  },
+  "software_and_compute": {
+    "colmap": "4.2.1 CPU-only build",
+    "openmvs": "2.4.0",
+    "processor": "AMD Ryzen 5 5625U",
+    "cpu_threads": 4,
+    "peak_working_set_gb": 1.47,
+    "densification_runtime_seconds": 1459.758
+  },
+  "sfm": {
+    "registered_images": 105,
+    "sparse_points": 17376,
+    "observations": 58805,
+    "mean_track_length": 3.3843,
+    "mean_reprojection_error_px": 1.1766,
+    "gps_alignment_reference_images": 105,
+    "gps_fit_residual_m": {
+      "mean": 0.5562,
+      "median": 0.5433,
+      "q90": 0.946,
+      "q95": 0.97,
+      "max": 1.345,
+      "count_over_1m": 5
+    },
+    "gps_accuracy_note": "Fit residual against consumer UAV GNSS positions, not independent absolute accuracy. No RTK/PPK or ground-control accuracy supplied."
+  },
+  "mvs_depth": {
+    "engine": "OpenMVS CPU PatchMatch, fusion mode 0",
+    "camera_frame_quantity": "Z along camera optical axis",
+    "unit": "m after GPS similarity alignment",
+    "map_count": 105,
+    "resolution_px": [800, 532],
+    "valid_pixels": 42911296,
+    "total_pixels": 44688000,
+    "overall_valid_fraction": 0.960242,
+    "per_image_valid_fraction": {
+      "median": 0.970341,
+      "q10": 0.964946,
+      "min": 0.711786,
+      "max": 0.974843
+    },
+    "maps_below_90_percent_valid": [
+      {"image": "DJI_0455.JPG", "valid_fraction": 0.711786},
+      {"image": "DJI_0403.JPG", "valid_fraction": 0.724918},
+      {"image": "DJI_0377.JPG", "valid_fraction": 0.821609},
+      {"image": "DJI_0429.JPG", "valid_fraction": 0.839777},
+      {"image": "DJI_0427.JPG", "valid_fraction": 0.882763},
+      {"image": "DJI_0428.JPG", "valid_fraction": 0.894471}
+    ],
+    "depth_value_range_m": [5.034, 17.242],
+    "depths_fused": 29083897,
+    "fused_points_before_roi_trim": 3212690,
+    "roi_points_removed": 97244,
+    "final_point_cloud_points": 3115446
+  },
+  "caveats": [
+    "Depth is camera-frame optical-axis Z, not height above the ground or rice plant height.",
+    "Absolute metric accuracy has not been validated against independent ground truth.",
+    "Camera-center spacings are derived from image GPS tags and do not establish true camera-footprint overlap."
+  ]
+}

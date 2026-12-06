@@ -1,0 +1,32 @@
+{
+  "images": {
+    "first_sequence_number": 425,
+    "last_sequence_number": 436,
+    "max_image_size_px": 1600,
+    "camera_model": "SIMPLE_RADIAL",
+    "shared_camera": true
+  },
+  "sfm": {
+    "feature_max_image_size_px": 1600,
+    "max_sift_features": 4096,
+    "cpu_threads": 4,
+    "sequential_overlap": 8,
+    "gpu": false
+  },
+  "metric_alignment": {
+    "reference": "private XMP GPS latitude, longitude, absolute altitude",
+    "alignment_type": "enu",
+    "ransac_max_error_m": 5.0,
+    "minimum_images": 3
+  },
+  "mvs": {
+    "engine": "OpenMVS CPU PatchMatch",
+    "fusion_mode": 0,
+    "cpu_threads": 4,
+    "max_resolution_px": 1600,
+    "resolution_level": 1,
+    "neighbor_views": 5,
+    "remove_depth_maps": false,
+    "depth_map_resolution_px_observed": [800, 534]
+  }
+}

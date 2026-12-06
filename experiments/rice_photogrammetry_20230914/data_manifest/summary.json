@@ -1,0 +1,118 @@
+{
+  "dataset_date": "2023-09-14",
+  "drive_folder": "20230914shitadai_Mavic2P_8m",
+  "source_csv_sha256": "86a1e416d1770b18316c8507b03304e0d5382e449425d35f40db83aa41baa18a",
+  "source_csv_bytes": 59581,
+  "source_csv_total_data_rows": 308,
+  "source_csv_mavic2pro_rows": 107,
+  "matched_images": 107,
+  "unmatched_images": 0,
+  "camera": {
+    "make": "Hasselblad",
+    "model": "L1D-20c",
+    "dimensions_px": [
+      5472,
+      3648
+    ],
+    "file_format": "MPO",
+    "focal_length_mm_exif": 10.26,
+    "software": "10.00.15.04"
+  },
+  "primary_flight": {
+    "first_image": "DJI_0377.JPG",
+    "last_image": "DJI_0481.JPG",
+    "image_count": 105,
+    "start_local_time": "2023-09-14 09:42:09",
+    "end_local_time": "2023-09-14 09:46:26",
+    "flight_height_category": "8 m",
+    "xmp_relative_altitude_range_m": [
+      7.7,
+      8.2
+    ],
+    "consecutive_horizontal_gps_distance_m": {
+      "count": 104,
+      "mean_m": 1.3842822531590135,
+      "median_m": 1.366145732037367,
+      "q10_m": 1.2281903273794095,
+      "q25_m": 1.3186576922039537,
+      "q75_m": 1.411771412610065,
+      "q90_m": 1.4667832683230628,
+      "min_m": 0.027968453316861763,
+      "max_m": 4.216078429357244,
+      "within_1_0_to_1_8_m": 95,
+      "over_2_m": 3
+    },
+    "inter_capture_time_s": {
+      "median": 2.0,
+      "mean": 2.4711538461538463,
+      "min": 1.0,
+      "max": 33.0
+    },
+    "steps_over_2m": [
+      {
+        "from": "DJI_0402.JPG",
+        "to": "DJI_0403.JPG",
+        "distance_m": 4.2161,
+        "time_s": 11.0
+      },
+      {
+        "from": "DJI_0428.JPG",
+        "to": "DJI_0429.JPG",
+        "distance_m": 3.9415,
+        "time_s": 11.0
+      },
+      {
+        "from": "DJI_0454.JPG",
+        "to": "DJI_0455.JPG",
+        "distance_m": 4.1711,
+        "time_s": 11.0
+      }
+    ]
+  },
+  "all_107_horizontal_gps_distance_m": {
+    "count": 106,
+    "mean_m": 4.825463596545547,
+    "median_m": 1.3676014578636848,
+    "q10_m": 1.228255650610003,
+    "q25_m": 1.3190699435179833,
+    "q75_m": 1.4144504426457922,
+    "q90_m": 1.4823010242980763,
+    "min_m": 0.027968453316861763,
+    "max_m": 347.4074101813894,
+    "within_1_0_to_1_8_m": 95,
+    "over_2_m": 5
+  },
+  "additional_high_altitude_images": [
+    {
+      "file": "DJI_0482.JPG",
+      "relative_altitude_m": 27.1,
+      "csv_gps_altitude_m": 167.0,
+      "reason_excluded_from_primary_spacing": "outside DJI_0377–DJI_0481 low-altitude sequence"
+    },
+    {
+      "file": "DJI_0483.JPG",
+      "relative_altitude_m": 126.0,
+      "csv_gps_altitude_m": 264.0,
+      "reason_excluded_from_primary_spacing": "outside DJI_0377–DJI_0481 low-altitude sequence"
+    }
+  ],
+  "csv_exif_xmp_crosscheck": {
+    "gps_coordinate_residual_m": {
+      "count": 107,
+      "median": 0.00408066854616333,
+      "max": 0.00888122467956465
+    },
+    "absolute_altitude_residual_m": {
+      "count": 107,
+      "median": 0.47999999999998977,
+      "max": 0.9799999999999898
+    },
+    "capture_times_exact_match_count": 107
+  },
+  "uncertainty_note": "Spacing is calculated from image GPS tags. No RTK/PPK accuracy estimate is present; reported spread is observed sample spread, not a confidence interval for absolute positioning.",
+  "analysis_runtime": {
+    "python": "3.11.1",
+    "pillow": "11.3.0"
+  },
+  "private_manifest_path": "data/lab_rice_uav/metadata_20230914_mavic2p.csv (git-ignored)"
+}
