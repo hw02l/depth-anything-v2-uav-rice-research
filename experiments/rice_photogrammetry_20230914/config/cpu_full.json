@@ -1,0 +1,52 @@
+{
+  "dataset_date": "2023-09-14",
+  "camera": "Hasselblad L1D-20c / DJI Mavic 2 Pro",
+  "primary_sequence": "DJI_0377.JPG through DJI_0481.JPG",
+  "image_count_expected": 105,
+  "exclude": {
+    "images": ["DJI_0482.JPG", "DJI_0483.JPG"],
+    "reason": "same folder label but XMP relative flight altitudes are 27.1 m and 126 m"
+  },
+  "input_resolution_px": [5472, 3648],
+  "sfm": {
+    "camera_model": "SIMPLE_RADIAL",
+    "shared_camera": true,
+    "max_image_size_px": 1600,
+    "max_sift_features": 4096,
+    "matching": ["sequential", "spatial reconnect"],
+    "sequential_overlap": 10,
+    "cpu_threads": 4,
+    "gpu": false
+  },
+  "spatial_matching": {
+    "max_neighbors": 20,
+    "min_neighbors": 2,
+    "max_distance_m": 20,
+    "ignore_altitude": true,
+    "cpu_threads": 4,
+    "gpu": false
+  },
+  "metric_alignment": {
+    "reference": "XMP GPS latitude, longitude and absolute altitude in private ignored work data",
+    "alignment_type": "enu",
+    "ransac_max_error_m": 5.0,
+    "minimum_reference_images": 3,
+    "accuracy_note": "consumer GNSS; no RTK/PPK accuracy supplied"
+  },
+  "mvs": {
+    "engine": "OpenMVS CPU PatchMatch default mode",
+    "fusion_mode": 0,
+    "cpu_threads": 4,
+    "input_max_resolution_px": 1600,
+    "resolution_level": 1,
+    "depth_map_resolution_px_expected": [800, 534],
+    "neighbor_views": 5,
+    "remove_depth_maps": false
+  },
+  "depth_output": {
+    "frame": "camera",
+    "quantity": "Z depth along camera optical axis",
+    "unit": "m after GPS similarity alignment",
+    "format": "NumPy .npy float32 plus confidence .npy"
+  }
+}
