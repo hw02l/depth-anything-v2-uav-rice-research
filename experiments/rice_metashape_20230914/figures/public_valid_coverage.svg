@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="620" viewBox="0 0 1040 620" role="img" aria-labelledby="title desc">
+<title id="title">MVS depth coverage on RGB pixel grids</title>
+<desc id="desc">Per-image valid pixel coverage for the 105-image M1, M2 and M3 experiments. Points show medians, lines show minimum to maximum. Coverage is not a depth accuracy score.</desc>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>text{font-family:Arial,sans-serif;fill:#202124}.small{font-size:15px}.label{font-size:19px}.title{font-size:25px;font-weight:700}</style>
+<text x="170" y="42" class="title">MVS depth coverage on RGB pixel grids</text>
+<text x="170" y="69" class="small">Median per-image fraction of pixels with valid Z-depth; whiskers show the min–max range</text>
+<g stroke="#d8dce2" stroke-width="1">
+<line x1="170" y1="105" x2="170" y2="520"/><line x1="336" y1="105" x2="336" y2="520"/><line x1="502" y1="105" x2="502" y2="520"/><line x1="668" y1="105" x2="668" y2="520"/><line x1="834" y1="105" x2="834" y2="520"/><line x1="1000" y1="105" x2="1000" y2="520"/>
+</g>
+<g class="small" text-anchor="middle">
+<text x="170" y="548">0%</text><text x="336" y="548">20%</text><text x="502" y="548">40%</text><text x="668" y="548">60%</text><text x="834" y="548">80%</text><text x="1000" y="548">100%</text>
+</g>
+<g class="label" text-anchor="end"><text x="152" y="180">M1 High / Mild</text><text x="152" y="318">M2 Ultra High / Mild</text><text x="152" y="457">M3 Ultra High / Disabled</text></g>
+<g stroke-linecap="round" stroke-width="5">
+<line x1="241" y1="174" x2="695" y2="174" stroke="#3567A6"/><line x1="206" y1="312" x2="502" y2="312" stroke="#A64B35"/><line x1="206" y1="451" x2="502" y2="451" stroke="#4F8B55"/>
+</g>
+<g stroke-width="2">
+<line x1="241" y1="165" x2="241" y2="183" stroke="#3567A6"/><line x1="695" y1="165" x2="695" y2="183" stroke="#3567A6"/>
+<line x1="206" y1="303" x2="206" y2="321" stroke="#A64B35"/><line x1="502" y1="303" x2="502" y2="321" stroke="#A64B35"/>
+<line x1="206" y1="442" x2="206" y2="460" stroke="#4F8B55"/><line x1="502" y1="442" x2="502" y2="460" stroke="#4F8B55"/>
+</g>
+<circle cx="409" cy="174" r="11" fill="#3567A6" stroke="#ffffff" stroke-width="2"/><circle cx="342" cy="312" r="11" fill="#A64B35" stroke="#ffffff" stroke-width="2"/><circle cx="342" cy="451" r="11" fill="#4F8B55" stroke="#ffffff" stroke-width="2"/>
+<g class="small"><text x="170" y="210">median 28.82%; 105 maps; 2736×1824 px</text><text x="170" y="348">median 20.74%; 105 maps; 5472×3648 px</text><text x="170" y="487">median 20.77%; 105 maps; 5472×3648 px</text></g>
+<text x="585" y="588" text-anchor="middle" class="small">Valid pixel coverage (not a depth-accuracy score)</text>
+<text x="170" y="608" class="small">Depth unit: m. Absolute accuracy is not independently validated; no source images or coordinates are shown.</text>
+</svg>

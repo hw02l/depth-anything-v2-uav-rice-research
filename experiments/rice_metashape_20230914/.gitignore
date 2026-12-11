@@ -1,0 +1,35 @@
+# Private GPU2 working data; do not publish.
+/input/
+/logs/
+/projects/
+/runs/
+/pilot/
+/backups/
+/private/
+/private_visualizations/
+/data_manifest/
+/rgb_aligned/
+/depth_native_undistorted/
+/depth_rgb_aligned/
+/depth_rgb_aligned_tif/
+/valid_masks_rgb_aligned/
+/camera_metadata_private/
+
+# Metashape projects and large or raw research data.
+*.psx
+*.psx.files/
+*.npy
+*.npz
+*.tif
+*.tiff
+*.dmap
+*.las
+*.laz
+*.ply
+*.JPG
+*.jpg
+*.jpeg
+
+# Private reports contain exact coordinates, internal CRS, or per-image metadata.
+*_private.json
+*_private.csv

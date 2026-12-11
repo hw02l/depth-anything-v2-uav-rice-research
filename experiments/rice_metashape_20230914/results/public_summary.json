@@ -1,0 +1,118 @@
+{
+  "dataset": {
+    "date": "2023-09-14",
+    "primary_images": 105,
+    "image_range": "DJI_0377.JPG–DJI_0481.JPG",
+    "camera": "DJI Mavic 2 Pro / Hasselblad L1D-20c",
+    "image_resolution_px": [5472, 3648],
+    "excluded_images": ["DJI_0482.JPG", "DJI_0483.JPG"]
+  },
+  "software": {
+    "metashape_professional": "2.3.0 build 21954"
+  },
+  "sfm": {
+    "registered_images": 105,
+    "tie_point_count": 69672,
+    "mean_tie_point_reprojection_error_px": 0.142,
+    "median_tie_point_reprojection_error_px": 0.112,
+    "p90_tie_point_reprojection_error_px": 0.32,
+    "metric_scale_coefficient": 0.544064983,
+    "camera_reference_fit_residual_m": {
+      "count": 105,
+      "mean": 0.448,
+      "median": 0.42,
+      "p90": 0.773,
+      "max": 0.849
+    },
+    "reference_fit_interpretation": "GNSS similarity-fit residuals; not independent ground-truth accuracy"
+  },
+  "mvs_variants": {
+    "M1": {
+      "quality": "High",
+      "downscale": 2,
+      "filter_mode": "Mild",
+      "depth_maps_exported": 105,
+      "runtime_seconds": 247.1,
+      "map_dimensions_px_counts": {"2736x1824": 105},
+      "rgb_aligned_valid_fraction": {"median": 0.2882, "min": 0.0853, "max": 0.6323},
+      "per_image_median_depth_m_range": [7.308, 7.965],
+      "maximum_rgb_to_depth_mapping_error_px": 0.0000000363
+    },
+    "M2": {
+      "quality": "Ultra High",
+      "downscale": 1,
+      "filter_mode": "Mild",
+      "depth_maps_exported": 105,
+      "runtime_seconds": 874.4,
+      "map_dimensions_px_counts": {"5472x3648": 105},
+      "rgb_aligned_valid_fraction": {"median": 0.2074, "min": 0.0429, "max": 0.4002},
+      "per_image_median_depth_m_range": [7.236, 7.959],
+      "maximum_rgb_to_depth_mapping_error_px": 0.0000000731,
+      "rgb_aligned_float32_tiff_count": 105
+    },
+    "M3": {
+      "quality": "Ultra High",
+      "downscale": 1,
+      "filter_mode": "Disabled",
+      "depth_maps_exported": 105,
+      "runtime_seconds": 875.3,
+      "map_dimensions_px_counts": {"5472x3648": 105},
+      "rgb_aligned_valid_fraction": {"median": 0.2077, "min": 0.0429, "max": 0.3996},
+      "per_image_median_depth_m_range": [7.237, 7.959],
+      "maximum_rgb_to_depth_mapping_error_px": 0.0000000731
+    }
+  },
+  "filter_comparison_sample": {
+    "image": "DJI_0420.JPG",
+    "comparison_pixels": 3843475,
+    "absolute_depth_difference_m": {
+      "median": 0.000656,
+      "p90": 0.002742,
+      "p99": 0.007343,
+      "max": 0.879755
+    },
+    "fraction_difference_over_0_05m": 0.000367,
+    "fraction_difference_over_0_10m": 0.00022
+  },
+  "selected_condition": {
+    "variant": "M2",
+    "reason": "Native-resolution depth maps with Mild filtering; M3 showed nearly identical median coverage and only a small fraction of large M2/M3 differences in the representative image."
+  },
+  "m4": {
+    "executed": false,
+    "reason": "M3 did not show widespread excess noise in the representative visual and numerical comparison; the conditional Moderate-filter experiment was not triggered."
+  },
+  "resources": {
+    "M1_MVS_runtime_seconds": 247.1,
+    "M2_MVS_runtime_seconds": 874.4,
+    "M3_MVS_runtime_seconds": 875.3,
+    "M3_gpu_utilization_peak_percent": 97,
+    "M3_gpu_memory_peak_mib": 1241,
+    "M3_gpu_temperature_peak_c": 59,
+    "M3_gpu_power_peak_w": 169.19,
+    "peak_system_memory_used_gib_approx": 12.5,
+    "swap_used": 0,
+    "gpu_workspace_size_gib_approx": 86
+  },
+  "validation": {
+    "registered_and_depth_map_count_per_variant": 105,
+    "depth_array_format": "float32 NPY, camera optical-axis Z in meters",
+    "valid_mask_values": [0, 1],
+    "rgb_depth_grid": "5472x3648 raw-JPEG pixel coordinates; calibration mapping sample error below 0.00000008 px",
+    "m2_rgb_aligned_float32_tiff_count": 105,
+    "m2_tiff_sample_format": "IEEE float32, 32 bits, LZW",
+    "metashape_projects_reopened_for_metadata_export": true,
+    "metashape_exit_139_after_save": "Observed after export-complete and project-save message; saved projects reopened and depth-map count verified."
+  },
+  "limitations": [
+    "No independent ground control, RTK/PPK, or measured crop-height reference was available.",
+    "GNSS fit residuals and image reprojection error do not establish absolute depth accuracy.",
+    "Valid-pixel coverage is limited: M2 median 20.74%, with image-wise minimum 4.29%.",
+    "Depth is camera optical-axis Z distance, not terrain elevation or rice plant height.",
+    "The M2/M3 per-pixel comparison uses a representative image and does not establish scene-wide ground truth."
+  ],
+  "backup": {
+    "destination_type": "Research-lab shared home storage (NFS)",
+    "status": "In progress at report draft time; final checksum verification pending."
+  }
+}
