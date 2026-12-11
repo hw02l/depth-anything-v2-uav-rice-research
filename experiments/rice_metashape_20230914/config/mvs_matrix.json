@@ -1,0 +1,6 @@
+{
+  "M1": {"description": "High quality, Mild filtering", "downscale": 2, "filter_mode": "MildFiltering"},
+  "M2": {"description": "Ultra High quality, Mild filtering", "downscale": 1, "filter_mode": "MildFiltering"},
+  "M3": {"description": "Ultra High quality, no depth filtering", "downscale": 1, "filter_mode": "NoFiltering"},
+  "M4": {"description": "Ultra High quality, Moderate filtering; conditional comparison", "downscale": 1, "filter_mode": "ModerateFiltering"}
+}
