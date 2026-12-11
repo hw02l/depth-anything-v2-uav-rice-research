@@ -113,6 +113,16 @@
   ],
   "backup": {
     "destination_type": "Research-lab shared home storage (NFS)",
-    "status": "In progress at report draft time; final checksum verification pending."
+    "status": "complete",
+    "file_count": 4312,
+    "total_size_gb_decimal_approx": 92.1,
+    "source_and_backup_file_count_and_total_bytes_match": true,
+    "integrity_check": {
+      "sha256_checked_files": 73,
+      "sha256_matches": 73,
+      "sha256_mismatches": 0,
+      "scope": "M1-M3 Metashape project packages, PSX descriptors, representative M2 depth arrays/TIFF/mask/visualization, and reproduction script; private receipt also verified"
+    },
+    "all_backup_files_sha256_hashed": false
   }
 }
