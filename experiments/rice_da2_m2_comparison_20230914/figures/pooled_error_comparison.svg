@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="520" viewBox="0 0 920 520" role="img" aria-labelledby="title desc">
+  <title id="title">Pooled depth errors against Metashape M2</title>
+  <desc id="desc">Both DA2 conditions have high pooled absolute and squared depth error on the same 105-image M2-valid-pixel mask. E3 epoch 5 with B3 is slightly worse than C0 epoch 20 with P0.</desc>
+  <rect width="920" height="520" fill="#fff"/>
+  <style>
+    text { font-family: Arial, sans-serif; fill: #182230; }
+    .title { font-size: 23px; font-weight: 700; }
+    .subtitle { font-size: 14px; fill: #425466; }
+    .axis { stroke: #98a6b3; stroke-width: 1; }
+    .grid { stroke: #e3e9ee; stroke-width: 1; }
+    .label { font-size: 16px; font-weight: 600; }
+    .tick { font-size: 12px; fill: #526170; }
+    .value { font-size: 14px; font-weight: 600; }
+    .c0 { fill: #2476a8; }
+    .e3 { fill: #d47a32; }
+  </style>
+  <text x="54" y="44" class="title">Depth Anything V2 vs Metashape M2</text>
+  <text x="54" y="70" class="subtitle">Pooled error on the same M2-valid pixels across 105 images; lower is better.</text>
+  <rect x="612" y="91" width="15" height="15" class="c0"/><text x="634" y="104" class="subtitle">C0 epoch 20 + P0</text>
+  <rect x="772" y="91" width="15" height="15" class="e3"/><text x="794" y="104" class="subtitle">E3 epoch 5 + B3</text>
+  <line x1="300" y1="130" x2="300" y2="420" class="axis"/>
+  <line x1="300" y1="420" x2="790" y2="420" class="axis"/>
+  <g class="grid">
+    <line x1="398" y1="130" x2="398" y2="420"/><line x1="496" y1="130" x2="496" y2="420"/>
+    <line x1="594" y1="130" x2="594" y2="420"/><line x1="692" y1="130" x2="692" y2="420"/>
+    <line x1="790" y1="130" x2="790" y2="420"/>
+  </g>
+  <g class="tick" text-anchor="middle">
+    <text x="300" y="442">0</text><text x="398" y="442">2</text><text x="496" y="442">4</text>
+    <text x="594" y="442">6</text><text x="692" y="442">8</text><text x="790" y="442">10 m</text>
+  </g>
+  <text x="54" y="222" class="label">MAE</text>
+  <rect x="300" y="185" width="344.1" height="27" rx="3" class="c0"/><text x="652" y="204" class="value">7.023 m</text>
+  <rect x="300" y="217" width="346.4" height="27" rx="3" class="e3"/><text x="654" y="236" class="value">7.069 m</text>
+  <text x="54" y="330" class="label">RMSE</text>
+  <rect x="300" y="293" width="345.6" height="27" rx="3" class="c0"/><text x="653" y="312" class="value">7.053 m</text>
+  <rect x="300" y="325" width="347.8" height="27" rx="3" class="e3"/><text x="655" y="344" class="value">7.098 m</text>
+  <text x="54" y="478" class="subtitle">Both conditions show about +7 m mean bias (prediction − M2); neither matches the reference well.</text>
+  <text x="54" y="500" class="subtitle">M2 is photogrammetric, not independent ground truth. No post-hoc scale correction was applied.</text>
+</svg>
+

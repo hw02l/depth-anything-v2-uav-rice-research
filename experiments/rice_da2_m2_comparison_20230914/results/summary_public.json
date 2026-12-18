@@ -1,0 +1,72 @@
+{
+  "experiment": "DA2-M2 comparison on 2023-09-14 rice UAV sequence",
+  "images": {
+    "count": 105,
+    "first": "DJI_0377.JPG",
+    "last": "DJI_0481.JPG",
+    "resolution_px": [5472, 3648]
+  },
+  "reference": {
+    "type": "Metashape M2 photogrammetric camera-frame Z-depth",
+    "unit": "m",
+    "mask": "same M2 valid mask for both conditions",
+    "median_valid_fraction": 0.20740335968759618,
+    "pooled_valid_pixels": 437760000,
+    "independent_ground_truth": false
+  },
+  "conditions": {
+    "C0_epoch20_P0": {
+      "image_count": 105,
+      "valid_pixel_count_pooled": 437760000,
+      "mae_m_pooled": 7.022802217792665,
+      "rmse_m_pooled": 7.053479899131305,
+      "abs_rel_pooled": 0.9366336752671807,
+      "bias_m_pooled": 7.022774316406863,
+      "pearson_r_pooled": 0.2860516776237993,
+      "local14_delta_mae_m_pooled": 0.02269409411508372,
+      "local14_delta_rmse_m_pooled": 0.0412697487611512,
+      "local14_large_delta_mae_m_pooled": 0.33987388923729306,
+      "local14_large_amplitude_ratio_pooled": 0.04853562464326212,
+      "local14_large_sign_match_rate_pooled": 0.531637094074322
+    },
+    "E3_epoch5_B3": {
+      "image_count": 105,
+      "valid_pixel_count_pooled": 437760000,
+      "mae_m_pooled": 7.068957766605214,
+      "rmse_m_pooled": 7.098011318995417,
+      "abs_rel_pooled": 0.9428045802525079,
+      "bias_m_pooled": 7.068930069053698,
+      "pearson_r_pooled": 0.29171458388622223,
+      "local14_delta_mae_m_pooled": 0.03149522794477417,
+      "local14_delta_rmse_m_pooled": 0.0525905196588599,
+      "local14_large_delta_mae_m_pooled": 0.33246756222561763,
+      "local14_large_amplitude_ratio_pooled": 0.10605795918231951,
+      "local14_large_sign_match_rate_pooled": 0.568128557080683
+    }
+  },
+  "paired_image_bootstrap_E3_B3_minus_C0_P0": {
+    "mae_m_pooled": {
+      "difference": 0.04714952940046313,
+      "ci95": [0.022602606021730476, 0.062190445967312005],
+      "replicates": 5000
+    },
+    "rmse_m_pooled": {
+      "difference": 0.04599760818194687,
+      "ci95": [0.01390964777550814, 0.06382444958100915],
+      "replicates": 5000
+    },
+    "abs_rel_pooled": {
+      "difference": 0.006299151742941156,
+      "ci95": [0.0031024120990027966, 0.008278884303422936],
+      "replicates": 5000
+    }
+  },
+  "interpretation": "E3-5+B3 has slightly higher pooled absolute error than C0-20+P0, while its large-local-change metrics improve slightly; both remain poor matches to M2.",
+  "limitations": [
+    "M2 is a photogrammetric reference, not independently surveyed ground truth.",
+    "The comparison changes both model checkpoint and inference method, so their effects cannot be isolated.",
+    "The original training base artifact was not found; its recorded hashes do not match the pinned public revision. All 287 checkpoint tensors loaded strictly, but initializer provenance remains unresolved.",
+    "The DA2 predictions were not rescaled or calibrated to M2."
+  ]
+}
+

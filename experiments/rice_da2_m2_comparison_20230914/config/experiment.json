@@ -1,0 +1,66 @@
+{
+  "dataset": {
+    "date": "2023-09-14",
+    "images": {
+      "first": "DJI_0377.JPG",
+      "last": "DJI_0481.JPG",
+      "count": 105,
+      "resolution_px": [5472, 3648]
+    }
+  },
+  "reference": {
+    "source": "Metashape M2",
+    "quantity": "camera-frame optical-axis Z-depth",
+    "unit": "m",
+    "mask": "same M2 valid-pixel mask for both conditions",
+    "posthoc_rescaling": false,
+    "independent_ground_truth": false
+  },
+  "conditions": {
+    "C0_epoch20_P0": {
+      "checkpoint_group": "C0",
+      "epoch": 20,
+      "inference": "P0 whole-image",
+      "short_side_px": 518
+    },
+    "E3_epoch5_B3": {
+      "checkpoint_group": "E3",
+      "epoch": 5,
+      "inference": "B3 global plus tile residual fusion",
+      "tile_size_px": 2000
+    }
+  },
+  "evaluation": {
+    "images_per_condition": 105,
+    "pooled_valid_pixels_per_condition": 437760000,
+    "median_image_valid_fraction": 0.20740335968759618,
+    "paired_image_bootstrap_replicates": 5000,
+    "paired_image_bootstrap_seed": 20261218,
+    "local_difference_stride_px": 14,
+    "large_local_difference_threshold_m": 0.2
+  },
+  "public_base_model": {
+    "repo_id": "depth-anything/Depth-Anything-V2-Metric-Outdoor-Small-hf",
+    "revision": "fd2c22027eaf20374204f14099b8341e1925ad39"
+  },
+  "runtime": {
+    "gpu": "Google Colab Tesla T4",
+    "python": "3.13.18",
+    "pytorch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "inference_seconds_sum": {
+      "C0_epoch20_P0": 64.586,
+      "E3_epoch5_B3": 290.568
+    },
+    "peak_vram_measured": false
+  },
+  "data_protection": {
+    "raw_images_in_git": false,
+    "raw_csv_in_git": false,
+    "gps_in_git": false,
+    "checkpoints_in_git": false,
+    "m2_arrays_in_git": false,
+    "image_derived_figures_in_git": false
+  }
+}
+
