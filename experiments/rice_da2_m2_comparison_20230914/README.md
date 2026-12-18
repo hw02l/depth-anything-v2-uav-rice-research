@@ -40,7 +40,7 @@ PR #10で作成したMetashape M2のカメラ座標系Z深度を参照として�
 
 ## 再現
 
-[`notebooks/DA2_M2_20230914_compare.ipynb`](notebooks/DA2_M2_20230914_compare.ipynb) にColab実行手順を示す。研究データとチェックポイントは利用者が非公開Drive内に用意する。ノートブックにはDrive ID、画像、CSV、重み、非公開結果を含めない。
+[`notebooks/DA2_M2_20230914_compare.ipynb`](notebooks/DA2_M2_20230914_compare.ipynb) にColab実行手順を示す。研究データとチェックポイントは利用者が非公開Drive内に用意する。ノートブックにはDrive ID、画像、CSV、重み、非公開結果を含めない。ノートブックは生成した代表比較図を表示し、結果一式を再開可能アップロードでDriveへ保存した後、MD5を照合する。同名の保存先フォルダが他者や公開リンクと共有されている場合はアップロードを止める。
 
 必要なデータ配置、実行引数、指標定義はノートブックと [`config/experiment.json`](config/experiment.json) を参照する。実行スクリプトは [`scripts/run_rice_depth_comparison.py`](scripts/run_rice_depth_comparison.py) である。
 
