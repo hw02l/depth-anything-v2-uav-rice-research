@@ -1,0 +1,29 @@
+{
+  "dataset_images": 105,
+  "image_size_px": [5472, 3648],
+  "common_m2_mask": true,
+  "M2_depth_definition": "camera optical-axis Z depth in metres",
+  "local_pair_spacing_px": 14,
+  "large_M2_delta_threshold_m": 0.2,
+  "image_holdout": {
+    "folds": 5,
+    "block_size_images": 21,
+    "order": "contiguous image-index blocks",
+    "role": "diagnostic only; one ordered capture, not external validation"
+  },
+  "m2_histogram": {
+    "minimum_m": 0,
+    "maximum_m": 80,
+    "bins": 65536,
+    "bin_width_m": 0.001220703125
+  },
+  "publication_rules": {
+    "raw_rgb_excluded": true,
+    "raw_depth_and_masks_excluded": true,
+    "raw_predictions_excluded": true,
+    "gps_and_camera_coordinates_excluded": true,
+    "per_image_metric_rows_excluded": true,
+    "prediction_hashes_excluded": true
+  }
+}
+
