@@ -1,0 +1,50 @@
+{
+  "review_bundle_checksum_matches_existing_record": true,
+  "rgb_m2_mask_inventory_entries_matched": 315,
+  "paired_conditions": {
+    "rows_per_condition": 105,
+    "same_image_order": true,
+    "same_per_image_m2_valid_count": true,
+    "same_per_image_m2_valid_fraction": true,
+    "pooled_valid_pixel_count_per_condition": 437760000
+  },
+  "m2_arrays": {
+    "count": 105,
+    "shape": [3648, 5472],
+    "depth_dtype": "little-endian float32",
+    "mask_dtype": "uint8",
+    "nonbinary_mask_bytes": 0,
+    "masked_nonfinite_or_nonpositive_depths": 0,
+    "maximum_absolute_image_sum_difference_from_saved_csv_m": 0.0,
+    "maximum_absolute_image_squared_sum_difference_from_saved_csv_m2": 0.0004233121871948242
+  },
+  "official_metric_reconciliation": {
+    "metrics_recomputed": 10,
+    "all_match_within_absolute_tolerance_1e-8": true
+  },
+  "checkpoints": {
+    "C0_E3_sha256_match_existing_records": true,
+    "strict_287_tensor_load_recorded_in_original_run": true,
+    "strict_load_reexecuted_during_this_diagnostic": false,
+    "training_base_model_hash_mismatch": "unresolved; not established as the cause"
+  },
+  "prediction_arrays": {
+    "npz_files_available_in_review_bundle": false,
+    "recorded_npz_hashes_reverified": false,
+    "full_large_archive_downloaded": false
+  },
+  "resources": {
+    "gpu_used": false,
+    "colab_used": false,
+    "metashape_reexecuted": false,
+    "research_lab_ssh_used": false
+  },
+  "public_data_safety": {
+    "raw_rgb_or_csv_included": false,
+    "raw_prediction_or_m2_arrays_included": false,
+    "gps_or_camera_coordinates_included": false,
+    "per_image_metric_rows_included": false,
+    "private_drive_ids_or_local_paths_included": false
+  }
+}
+

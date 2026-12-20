@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="560" viewBox="0 0 1100 560">
+<title>Anonymous distribution of per-image masked mean depth</title>
+<desc>Histogram of each image mean on the common M2-valid mask, with each of 105 images equally weighted.</desc>
+<rect width="1100" height="560" fill="white"/>
+<text x="550.0" y="32.0" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" fill="#1f2937" >Per-image mean depth distribution (105 images, equal image weight)</text>
+<text x="550.0" y="54.0" font-family="Arial,sans-serif" font-size="12" text-anchor="middle" fill="#4b5563" >Each mean uses that image’s shared M2-valid pixels; histogram bins are 0.25 m</text>
+<line x1="90" y1="440.0" x2="1045" y2="440.0" stroke="#e5e7eb"/>
+<text x="78.0" y="444.0" font-family="Arial,sans-serif" font-size="11" text-anchor="end" fill="#1f2937" >0</text>
+<line x1="90" y1="360.2" x2="1045" y2="360.2" stroke="#e5e7eb"/>
+<text x="78.0" y="364.2" font-family="Arial,sans-serif" font-size="11" text-anchor="end" fill="#1f2937" >11</text>
+<line x1="90" y1="280.4" x2="1045" y2="280.4" stroke="#e5e7eb"/>
+<text x="78.0" y="284.4" font-family="Arial,sans-serif" font-size="11" text-anchor="end" fill="#1f2937" >22</text>
+<line x1="90" y1="200.6" x2="1045" y2="200.6" stroke="#e5e7eb"/>
+<text x="78.0" y="204.6" font-family="Arial,sans-serif" font-size="11" text-anchor="end" fill="#1f2937" >33</text>
+<line x1="90" y1="120.8" x2="1045" y2="120.8" stroke="#e5e7eb"/>
+<text x="78.0" y="124.8" font-family="Arial,sans-serif" font-size="11" text-anchor="end" fill="#1f2937" >44</text>
+<line x1="90" y1="70" x2="90" y2="440" stroke="#374151"/>
+<line x1="90" y1="440" x2="1045" y2="440" stroke="#374151"/>
+<line x1="90.0" y1="440" x2="90.0" y2="445" stroke="#374151"/>
+<text x="90.0" y="462.0" font-family="Arial,sans-serif" font-size="11" text-anchor="middle" fill="#1f2937" >0</text>
+<line x1="185.5" y1="440" x2="185.5" y2="445" stroke="#374151"/>
+<text x="185.5" y="462.0" font-family="Arial,sans-serif" font-size="11" text-anchor="middle" fill="#1f2937" >2</text>
+<line x1="281.0" y1="440" x2="281.0" y2="445" stroke="#374151"/>
+<text x="281.0" y="462.0" font-family="Arial,sans-serif" font-size="11" text-anchor="middle" fill="#1f2937" >4</text>
+<line x1="376.5" y1="440" x2="376.5" y2="445" stroke="#374151"/>
+<text x="376.5" y="462.0" font-family="Arial,sans-serif" font-size="11" text-anchor="middle" fill="#1f2937" >6</text>
+<line x1="472.0" y1="440" x2="472.0" y2="445" stroke="#374151"/>
+<text x="472.0" y="462.0" font-family="Arial,sans-serif" font-size="11" text-anchor="middle" fill="#1f2937" >8</text>
+<line x1="567.5" y1="440" x2="567.5" y2="445" stroke="#374151"/>
+<text x="567.5" y="462.0" font-family="Arial,sans-serif" font-size="11" text-anchor="middle" fill="#1f2937" >10</text>
+<line x1="663.0" y1="440" x2="663.0" y2="445" stroke="#374151"/>
+<text x="663.0" y="462.0" font-family="Arial,sans-serif" font-size="11" text-anchor="middle" fill="#1f2937" >12</text>
+<line x1="758.5" y1="440" x2="758.5" y2="445" stroke="#374151"/>
+<text x="758.5" y="462.0" font-family="Arial,sans-serif" font-size="11" text-anchor="middle" fill="#1f2937" >14</text>
+<line x1="854.0" y1="440" x2="854.0" y2="445" stroke="#374151"/>
+<text x="854.0" y="462.0" font-family="Arial,sans-serif" font-size="11" text-anchor="middle" fill="#1f2937" >16</text>
+<line x1="949.5" y1="440" x2="949.5" y2="445" stroke="#374151"/>
+<text x="949.5" y="462.0" font-family="Arial,sans-serif" font-size="11" text-anchor="middle" fill="#1f2937" >18</text>
+<line x1="1045.0" y1="440" x2="1045.0" y2="445" stroke="#374151"/>
+<text x="1045.0" y="462.0" font-family="Arial,sans-serif" font-size="11" text-anchor="middle" fill="#1f2937" >20</text>
+<rect x="424.25" y="432.7" width="11.94" height="7.3" fill="#2563eb" opacity="0.72"/>
+<rect x="436.19" y="106.3" width="11.94" height="333.7" fill="#2563eb" opacity="0.72"/>
+<rect x="448.12" y="70.0" width="11.94" height="370.0" fill="#2563eb" opacity="0.72"/>
+<rect x="460.06" y="389.2" width="11.94" height="50.8" fill="#2563eb" opacity="0.72"/>
+<rect x="746.56" y="411.0" width="11.94" height="29.0" fill="#ea580c" opacity="0.72"/>
+<rect x="758.50" y="222.4" width="11.94" height="217.6" fill="#ea580c" opacity="0.72"/>
+<rect x="770.44" y="164.3" width="11.94" height="275.7" fill="#ea580c" opacity="0.72"/>
+<rect x="782.38" y="396.5" width="11.94" height="43.5" fill="#ea580c" opacity="0.72"/>
+<rect x="794.31" y="396.5" width="11.94" height="43.5" fill="#ea580c" opacity="0.72"/>
+<rect x="806.25" y="382.0" width="11.94" height="58.0" fill="#ea580c" opacity="0.72"/>
+<rect x="818.19" y="382.0" width="11.94" height="58.0" fill="#ea580c" opacity="0.72"/>
+<rect x="830.12" y="418.2" width="11.94" height="21.8" fill="#ea580c" opacity="0.72"/>
+<rect x="842.06" y="432.7" width="11.94" height="7.3" fill="#ea580c" opacity="0.72"/>
+<rect x="901.75" y="432.7" width="11.94" height="7.3" fill="#ea580c" opacity="0.72"/>
+<rect x="758.50" y="215.1" width="11.94" height="224.9" fill="#16a34a" opacity="0.72"/>
+<rect x="770.44" y="178.8" width="11.94" height="261.2" fill="#16a34a" opacity="0.72"/>
+<rect x="782.38" y="374.7" width="11.94" height="65.3" fill="#16a34a" opacity="0.72"/>
+<rect x="794.31" y="382.0" width="11.94" height="58.0" fill="#16a34a" opacity="0.72"/>
+<rect x="806.25" y="403.7" width="11.94" height="36.3" fill="#16a34a" opacity="0.72"/>
+<rect x="818.19" y="403.7" width="11.94" height="36.3" fill="#16a34a" opacity="0.72"/>
+<rect x="830.12" y="374.7" width="11.94" height="65.3" fill="#16a34a" opacity="0.72"/>
+<rect x="842.06" y="432.7" width="11.94" height="7.3" fill="#16a34a" opacity="0.72"/>
+<rect x="865.94" y="432.7" width="11.94" height="7.3" fill="#16a34a" opacity="0.72"/>
+<rect x="170" y="490" width="16" height="16" fill="#2563eb"/>
+<text x="194.0" y="503.0" font-family="Arial,sans-serif" font-size="12" text-anchor="start" fill="#1f2937" >M2</text>
+<rect x="440" y="490" width="16" height="16" fill="#ea580c"/>
+<text x="464.0" y="503.0" font-family="Arial,sans-serif" font-size="12" text-anchor="start" fill="#1f2937" >C0 epoch20 + P0</text>
+<rect x="710" y="490" width="16" height="16" fill="#16a34a"/>
+<text x="734.0" y="503.0" font-family="Arial,sans-serif" font-size="12" text-anchor="start" fill="#1f2937" >E3 epoch5 + B3</text>
+<text x="35.0" y="260.0" font-family="Arial,sans-serif" font-size="12" text-anchor="middle" fill="#1f2937" transform="rotate(-90 35 260)">Image count</text>
+<text x="550.0" y="535.0" font-family="Arial,sans-serif" font-size="13" text-anchor="middle" fill="#1f2937" >Mean depth on common mask (m)</text>
+</svg>
